@@ -11,6 +11,7 @@
 <p align="center">
   <a href="LICENSE"><img src="https://img.shields.io/badge/Licen%C3%A7a-GPL--3.0--or--later-blue.svg" alt="Licença: GPL-3.0-or-later"></a>
   <a href="CHANGELOG.md"><img src="https://img.shields.io/badge/vers%C3%A3o-0.1.1-green.svg" alt="Versão 0.1.1"></a>
+  <a href="https://doi.org/10.5281/zenodo.24737172"><img src="https://zenodo.org/badge/DOI/10.5281/zenodo.24737172.svg" alt="DOI"></a>
   <a href="#requisitos"><img src="https://img.shields.io/badge/plataforma-Ubuntu%2024.04%2B%20%7C%20Linux-orange.svg" alt="Plataforma: Ubuntu 24.04+ | Linux"></a>
 </p>
 
@@ -262,7 +263,15 @@ rm -rf ~/.config/openburnbolt
 
 ## Citação e depósito científico
 
-Para citar o **OpenBurnBolt** em trabalhos acadêmicos, técnicos ou institucionais (incluindo formato **ABNT NBR 6023**, BibTeX e APA), consulte [docs/CITATION.md](docs/CITATION.md) e [`CITATION.cff`](CITATION.cff) (autor: **Alides Baptista Chimin Junior**, ORCID [0000-0002-7436-390X](https://orcid.org/0000-0002-7436-390X), Universidade Estadual do Centro-Oeste — UNICENTRO).
+Para citar o **OpenBurnBolt** em trabalhos acadêmicos, técnicos ou institucionais (autor: **Alides Baptista Chimin Junior**, ORCID [0000-0002-7436-390X](https://orcid.org/0000-0002-7436-390X), Universidade Estadual do Centro-Oeste — UNICENTRO):
+
+- **DOI geral do software (todas as versões):** [10.5281/zenodo.24737172](https://doi.org/10.5281/zenodo.24737172)
+- **DOI da versão `0.1.1`:** [10.5281/zenodo.24737173](https://doi.org/10.5281/zenodo.24737173)
+
+**Referência ABNT (NBR 6023):**
+> CHIMIN JUNIOR, Alides Baptista. **OpenBurnBolt: Remote Optical Disc Burning and Management for Linux**. Versão 0.1.1. [S. l.]: Zenodo, 2026. Software. Disponível em: https://github.com/AlidesChimin/OpenBurnBolt. DOI: 10.5281/zenodo.24737173.
+
+Consulte também [docs/CITATION.md](docs/CITATION.md) (ABNT, BibTeX e APA) e [`CITATION.cff`](CITATION.cff).
 
 ---
 

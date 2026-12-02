@@ -11,6 +11,7 @@
 <p align="center">
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-GPL--3.0--or--later-blue.svg" alt="License: GPL-3.0-or-later"></a>
   <a href="CHANGELOG.md"><img src="https://img.shields.io/badge/version-0.1.1-green.svg" alt="Version 0.1.1"></a>
+  <a href="https://doi.org/10.5281/zenodo.24737172"><img src="https://zenodo.org/badge/DOI/10.5281/zenodo.24737172.svg" alt="DOI"></a>
   <a href="#requirements"><img src="https://img.shields.io/badge/platform-Ubuntu%2024.04%2B%20%7C%20Linux-orange.svg" alt="Platform: Ubuntu 24.04+ | Linux"></a>
 </p>
 
@@ -263,7 +264,12 @@ rm -rf ~/.config/openburnbolt
 
 ## Citation & Scientific Archiving
 
-If you reference **OpenBurnBolt** in academic, technical, or institutional work, please see [docs/CITATION.md](docs/CITATION.md) and [`CITATION.cff`](CITATION.cff) (author: **Alides Baptista Chimin Junior**, ORCID [0000-0002-7436-390X](https://orcid.org/0000-0002-7436-390X), Universidade Estadual do Centro-Oeste — UNICENTRO).
+If you reference **OpenBurnBolt** in academic, technical, or institutional work, please cite the Zenodo archive (author: **Alides Baptista Chimin Junior**, ORCID [0000-0002-7436-390X](https://orcid.org/0000-0002-7436-390X), Universidade Estadual do Centro-Oeste — UNICENTRO):
+
+- **Concept DOI (all versions):** [10.5281/zenodo.24737172](https://doi.org/10.5281/zenodo.24737172)
+- **Version `0.1.1` DOI:** [10.5281/zenodo.24737173](https://doi.org/10.5281/zenodo.24737173)
+
+Full ABNT (NBR 6023), BibTeX, and APA citation formats are provided in [docs/CITATION.md](docs/CITATION.md) and [`CITATION.cff`](CITATION.cff).
 
 ---
 

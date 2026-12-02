@@ -4,6 +4,14 @@ message: "If you use OpenBurnBolt in research, teaching, or technical workflows,
 type: software
 version: "0.1.1"
 date-released: "2026-12-02"
+doi: "10.5281/zenodo.24737173"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.24737173"
+    description: "Version 0.1.1 DOI on Zenodo"
+  - type: doi
+    value: "10.5281/zenodo.24737172"
+    description: "Concept DOI representing all versions of OpenBurnBolt on Zenodo"
 license: "GPL-3.0-or-later"
 repository-code: "https://github.com/AlidesChimin/OpenBurnBolt"
 url: "https://github.com/AlidesChimin/OpenBurnBolt"
