@@ -1,0 +1,26 @@
+# OpenBurnBolt Server — Default configuration
+# Set bind_host to your LAN IP address before enabling network access.
+
+[server]
+bind_host = "127.0.0.1"
+port = 8743
+data_dir = "/var/lib/openburnbolt"
+
+[tls]
+cert_path = "/etc/openburnbolt/tls/server.crt"
+key_path = "/etc/openburnbolt/tls/server.key"
+hostname = "openburnbolt.local"
+
+[storage]
+# Maximum temporary storage quota for OpenBurnBolt staging/artifacts (default: 16 GiB)
+quota_bytes = 17179869184
+# Minimum free space reserved on the host filesystem (default: 15 GiB)
+min_free_reserve_bytes = 16106127360
+# Additional warning margin above reserve (default: 2 GiB)
+warning_margin_bytes = 2147483648
+
+[drive]
+# "xorriso" for physical optical drive; "simulated" for local testing without hardware
+backend = "xorriso"
+# Persistent /dev/disk/by-id/... path recommended for production servers
+device = "/dev/sr0"

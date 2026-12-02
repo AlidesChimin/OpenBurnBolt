@@ -1,0 +1,62 @@
+# OpenBurnBolt - .gitignore
+
+# Secrets, tokens, and TLS keys/certificates
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.crt
+*.csr
+*.p12
+*.pfx
+*.pin
+tokens.json
+secrets.*
+*.local.toml
+*.local.json
+*.local.yaml
+
+# Local runtime state, staging, and disc images
+.local_dev/
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+*.iso
+*.img
+*.bin
+*.cue
+staging/
+
+# Python / build / test artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+build/
+dist/
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Built Debian packages
+*.deb
+*.dsc
+*.tar.xz
+*.build
+*.buildinfo
+*.changes
+
+# Editors & OS
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store

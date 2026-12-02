@@ -1,0 +1,35 @@
+{
+  "title": "OpenBurnBolt: Remote Optical Disc Burning and Management for Linux",
+  "upload_type": "software",
+  "version": "0.1.1",
+  "publication_date": "2026-12-02",
+  "access_right": "open",
+  "license": "GPL-3.0-or-later",
+  "creators": [
+    {
+      "name": "Chimin Junior, Alides Baptista",
+      "affiliation": "Universidade Estadual do Centro-Oeste (UNICENTRO)",
+      "orcid": "0000-0002-7436-390X"
+    }
+  ],
+  "description": "<p><strong>OpenBurnBolt: Remote Optical Disc Burning and Management for Linux</strong> (<em>\"Burn discs, not your computer.\"</em>) is a lightweight, free and open-source software (GPL-3.0-or-later) designed to repurpose optical disc drives (CD/DVD) installed on Linux computers or servers, making their reading, burning, erasing, verification, and ejection capabilities safely accessible over a local area network (LAN).</p><p><strong>Architecture &amp; Technical Contributions:</strong> OpenBurnBolt follows a decoupled client-server architecture packaged as native Debian/Ubuntu <code>.deb</code> packages with minimal native APT dependencies (no Docker or external database servers required). The headless server (<code>openburnbolt-server</code>, Python 3 / FastAPI / Uvicorn / SQLite WAL) runs under a dedicated unprivileged <code>systemd</code> service with strict sandboxing, enforces TLS 1.3 with SHA-256 certificate pinning before transmitting credentials, manages per-device access tokens with role-based access control (admin/operator), coordinates exclusive drive access, validates uploads with streaming SHA-256 checks and live <code>statvfs</code> storage quota and host free-space reserve guards, and delegates optical operations safely to GNU <code>xorriso</code> (<code>shell=False</code>). The native Ubuntu desktop client (<code>openburnbolt-desktop</code>, Python 3 / GTK4 / Libadwaita) provides drag-and-drop file/folder/ISO selection, disc tree browsing, file extraction, ISO image creation, GNOME Keyring token storage, and an administrator-only Authorized Devices interface to generate, copy (one-time), and revoke client tokens without SSH access.</p><p><strong>Validation Status &amp; Limitations:</strong> Core security, concurrency, storage protection, crash recovery, and GNU <code>xorriso</code> <code>stdio:</code> workflows are covered by an automated test suite (14 tests). Physical drive identification, real DVD-ROM reading, file listing, file extraction, ISO image creation, data integrity checks, network transfer, and remote tray ejection have been validated on physical Linux optical hardware. Physical CD/DVD burning, rewritable media erasing/formatting, and post-burn physical verification remain pending validation with physical writable media. Pure UDF (non-ISO 9660 bridge) discs, audio CDs, and Blu-ray authoring are outside the scope of version 0.1.1.</p><hr><p><strong>Descrição em Português (Brasil):</strong> O <strong>OpenBurnBolt</strong> (<em>\"Queime discos, não seu computador.\"</em>) é um software livre (GPL-3.0-or-later) leve e seguro que permite reaproveitar gravadores ópticos (CD/DVD) instalados em computadores ou servidores Linux, disponibilizando suas funcionalidades de leitura, gravação, apagamento, verificação e ejeção pela rede local (LAN). A arquitetura cliente-servidor distribui pacotes <code>.deb</code> nativos para Ubuntu com dependências APT enxutas, combinando um servidor <code>systemd</code> isolado sem privilégios de root (Python 3, FastAPI, Uvicorn com TLS 1.3 estrito, SQLite WAL e GNU <code>xorriso</code>) e um cliente gráfico nativo em GTK4/Libadwaita com armazenamento de tokens no Chaveiro do GNOME e gerenciamento gráfico de dispositivos autorizados para administradores (sem exigir SSH). A leitura física de DVD foi validada em gravador óptico real; gravação, apagamento e regravação em mídias físicas permanecem pendentes de homologação física (testadas atualmente via suíte automatizada e imagens virtuais <code>xorriso stdio:</code>).</p>",
+  "keywords": [
+    "Linux",
+    "Ubuntu",
+    "Python",
+    "GTK4",
+    "Libadwaita",
+    "Optical Drive",
+    "CD/DVD Burning",
+    "xorriso",
+    "TLS 1.3",
+    "Free Software"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/AlidesChimin/OpenBurnBolt",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}

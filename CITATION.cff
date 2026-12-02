@@ -1,0 +1,35 @@
+cff-version: 1.2.0
+title: "OpenBurnBolt: Remote Optical Disc Burning and Management for Linux"
+message: "If you use OpenBurnBolt in research, teaching, or technical workflows, please cite it using the metadata below."
+type: software
+version: "0.1.1"
+date-released: "2026-12-02"
+license: "GPL-3.0-or-later"
+repository-code: "https://github.com/AlidesChimin/OpenBurnBolt"
+url: "https://github.com/AlidesChimin/OpenBurnBolt"
+abstract: >-
+  OpenBurnBolt ("Burn discs, not your computer.") is a lightweight, free and
+  open-source client-server application that allows reusing optical disc drives
+  (CD/DVD) installed on Linux computers or servers across a local area network.
+  It combines a hardened Python/FastAPI headless server backed by GNU xorriso
+  over strict HTTPS (TLS 1.3) with a native Ubuntu GTK4/Libadwaita desktop
+  client supporting certificate pinning, per-device bearer token authentication,
+  in-app authorized device management, SHA-256 transfer integrity verification,
+  and storage quota/host-reserve protection.
+authors:
+  - family-names: "Chimin Junior"
+    given-names: "Alides Baptista"
+    affiliation: "Universidade Estadual do Centro-Oeste (UNICENTRO)"
+    orcid: "https://orcid.org/0000-0002-7436-390X"
+keywords:
+  - linux
+  - ubuntu
+  - python
+  - gtk4
+  - libadwaita
+  - optical-drive
+  - cd-dvd-burning
+  - xorriso
+  - tls-1-3
+  - free-software
+  - open-source

@@ -1,0 +1,133 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img" aria-label="OpenBurnBolt — Burn discs, not your computer">
+  <defs>
+    <!-- Classic Tango/FOSS tactile metallic gradients (crisp, non-glossy-AI) -->
+    <linearGradient id="srvBody" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#5B6578"/>
+      <stop offset="100%" stop-color="#353C49"/>
+    </linearGradient>
+    <linearGradient id="srvTop" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#7B879D"/>
+      <stop offset="100%" stop-color="#535D70"/>
+    </linearGradient>
+    <linearGradient id="discMetal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F7FAFC"/>
+      <stop offset="48%" stop-color="#CBD5E1"/>
+      <stop offset="100%" stop-color="#94A3B8"/>
+    </linearGradient>
+    <linearGradient id="boltFill" x1="0" y1="0" x2="0.4" y2="1">
+      <stop offset="0%" stop-color="#FFF04B"/>
+      <stop offset="55%" stop-color="#FFB800"/>
+      <stop offset="100%" stop-color="#FF5500"/>
+    </linearGradient>
+    <linearGradient id="cableGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#1D4ED8"/>
+      <stop offset="100%" stop-color="#0EA5E9"/>
+    </linearGradient>
+    <clipPath id="discClip">
+      <ellipse cx="64" cy="89" rx="34" ry="20"/>
+    </clipPath>
+  </defs>
+
+  <!-- Subtle grounded shadow under server & tray -->
+  <ellipse cx="68" cy="116" rx="48" ry="8" fill="#111827" opacity="0.22"/>
+
+  <!-- ================= 1. RETRO LINUX SERVER CHASSIS (Right / Back) ================= -->
+  <!-- Top isometric face of server -->
+  <polygon points="48,38 106,38 118,48 60,48" fill="url(#srvTop)" stroke="#181B22" stroke-width="3.5" stroke-linejoin="round"/>
+  <!-- Front steel bezel of server -->
+  <rect x="60" y="48" width="58" height="62" rx="5" fill="url(#srvBody)" stroke="#181B22" stroke-width="3.5" stroke-linejoin="round"/>
+  <!-- Left side perspective panel -->
+  <polygon points="48,38 60,48 60,110 48,98" fill="#2A303C" stroke="#181B22" stroke-width="3.5" stroke-linejoin="round"/>
+
+  <!-- Server top vent grill (classic rackmount look) -->
+  <line x1="68" y1="57" x2="90" y2="57" stroke="#1F242E" stroke-width="3" stroke-linecap="round"/>
+  <line x1="68" y1="63" x2="90" y2="63" stroke="#1F242E" stroke-width="3" stroke-linecap="round"/>
+
+  <!-- Classic status LEDs (green active, amber disk, red burn) -->
+  <circle cx="99" cy="57" r="3.2" fill="#22C55E" stroke="#181B22" stroke-width="1.6"/>
+  <circle cx="108" cy="57" r="3.2" fill="#FACC15" stroke="#181B22" stroke-width="1.6"/>
+  <circle cx="108" cy="66" r="2.6" fill="#EF4444" stroke="#181B22" stroke-width="1.5"/>
+
+  <!-- Optical drive bay bezel & dark recessed slot -->
+  <rect x="66" y="74" width="46" height="14" rx="2.5" fill="#1F242E" stroke="#181B22" stroke-width="2.5"/>
+  <!-- Little eject button on drive bay -->
+  <rect x="101" y="79" width="7" height="4" rx="1" fill="#94A3B8" stroke="#181B22" stroke-width="1.2"/>
+
+  <!-- Lower server rack trim & handle bars -->
+  <rect x="66" y="94" width="46" height="9" rx="2" fill="#262C36" stroke="#181B22" stroke-width="2"/>
+  <circle cx="72" cy="98.5" r="1.8" fill="#64748B"/>
+  <circle cx="106" cy="98.5" r="1.8" fill="#64748B"/>
+
+  <!-- ================= 2. OPEN OPTICAL TRAY + CD/DVD DISC ================= -->
+  <!-- Dark tray lip sticking out from server bay -->
+  <path d="M24,93 C24,106 42,115 65,115 C88,115 104,106 104,93 L100,85 L28,85 Z"
+        fill="#222731" stroke="#181B22" stroke-width="3.5" stroke-linejoin="round"/>
+
+  <!-- Optical Disc (CD/DVD) resting on open tray -->
+  <ellipse cx="64" cy="89" rx="34" ry="20" fill="url(#discMetal)" stroke="#181B22" stroke-width="3.5"/>
+
+  <!-- Classic bold FOSS rainbow diffraction wedges clipped to disc -->
+  <g clip-path="url(#discClip)" opacity="0.82">
+    <polygon points="64,89 28,74 44,66" fill="#38BDF8"/>
+    <polygon points="64,89 44,66 64,66" fill="#A3E635"/>
+    <polygon points="64,89 82,111 100,101" fill="#F472B6"/>
+    <polygon points="64,89 65,112 82,111" fill="#38BDF8"/>
+    <polygon points="64,89 28,96 42,107" fill="#FB923C" opacity="0.65"/>
+  </g>
+  <!-- Crisp disc outer outline again over wedges -->
+  <ellipse cx="64" cy="89" rx="34" ry="20" fill="none" stroke="#181B22" stroke-width="3.5"/>
+  <!-- Inner clamping ring & spindle hole -->
+  <ellipse cx="64" cy="89" rx="11.5" ry="6.8" fill="#E2E8F0" stroke="#181B22" stroke-width="2.4"/>
+  <ellipse cx="64" cy="89" rx="5.5" ry="3.2" fill="#222731" stroke="#181B22" stroke-width="2.2"/>
+
+  <!-- ================= 3. NETWORK CABLE + RJ45 PLUG (Top-Left) ================= -->
+  <!-- Curved Ethernet cable entering from top-left -->
+  <path d="M6,26 C18,26 24,14 38,17 C46,19 50,24 54,28"
+        fill="none" stroke="#181B22" stroke-width="11" stroke-linecap="round"/>
+  <path d="M6,26 C18,26 24,14 38,17 C46,19 50,24 54,28"
+        fill="none" stroke="url(#cableGrad)" stroke-width="5.5" stroke-linecap="round"/>
+  <!-- Glowing data packet dots along the LAN wire -->
+  <circle cx="15" cy="24" r="2.2" fill="#E0F2FE"/>
+  <circle cx="29" cy="17.5" r="2.2" fill="#7DD3FC"/>
+
+  <!-- Chunky classic RJ45 Ethernet connector at cable end -->
+  <g transform="translate(52,27) rotate(36)">
+    <!-- Plug boot -->
+    <rect x="-8" y="-7" width="10" height="14" rx="2.5" fill="#1E40AF" stroke="#181B22" stroke-width="2.8"/>
+    <!-- Clear/amber RJ45 head with gold pins -->
+    <rect x="2" y="-8.5" width="13" height="17" rx="2" fill="#E2E8F0" stroke="#181B22" stroke-width="2.8"/>
+    <line x1="11" y1="-5" x2="14" y2="-5" stroke="#D97706" stroke-width="2.2"/>
+    <line x1="11" y1="-1.5" x2="14" y2="-1.5" stroke="#D97706" stroke-width="2.2"/>
+    <line x1="11" y1="2" x2="14" y2="2" stroke="#D97706" stroke-width="2.2"/>
+    <line x1="11" y1="5.5" x2="14" y2="5.5" stroke="#D97706" stroke-width="2.2"/>
+  </g>
+
+  <!-- ================= 4. IRREVERENT LIGHTNING BOLT STRIKING THE DISC ================= -->
+  <!-- Bold electric bolt erupting directly from the RJ45 pins straight onto the spinning disc -->
+  <polygon points="56,31 74,40 61,48 80,53 54,84 61,60 44,57"
+           fill="url(#boltFill)" stroke="#181B22" stroke-width="3.8" stroke-linejoin="round"/>
+  <!-- Crisp comic highlight edge inside bolt -->
+  <polygon points="58,34 69,40 58,48 73,53 58,72 63,58 49,55"
+           fill="#FFF9A6" opacity="0.65"/>
+
+  <!-- Small electric arc crackling right at the RJ45 plug exit -->
+  <circle cx="57" cy="33" r="3.4" fill="#FFFBEB" stroke="#181B22" stroke-width="1.8"/>
+
+  <!-- Impact scorch & cheeky comic zap sparks where bolt hits the disc -->
+  <ellipse cx="56" cy="84" rx="6" ry="3.2" fill="#FF5500" opacity="0.85"/>
+  <circle cx="56" cy="84" r="2.6" fill="#FFFBEB"/>
+
+  <!-- Comic spark lines radiating from disc impact -->
+  <g stroke="#181B22" stroke-width="4.2" stroke-linecap="round">
+    <line x1="45" y1="81" x2="36" y2="76"/>
+    <line x1="47" y1="90" x2="38" y2="95"/>
+    <line x1="72" y1="78" x2="80" y2="73"/>
+  </g>
+  <g stroke="#FFE135" stroke-width="2.2" stroke-linecap="round">
+    <line x1="45" y1="81" x2="36" y2="76"/>
+    <line x1="47" y1="90" x2="38" y2="95"/>
+    <line x1="72" y1="78" x2="80" y2="73"/>
+  </g>
+  <!-- Tiny stray spark star -->
+  <polygon points="32,66 34,70 38,71 34,73 32,77 30,73 26,71 30,70" fill="#FFE135" stroke="#181B22" stroke-width="1.5" stroke-linejoin="round"/>
+</svg>

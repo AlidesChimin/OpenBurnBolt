@@ -1,0 +1,14 @@
+[Desktop Entry]
+Type=Application
+Name=OpenBurnBolt
+GenericName=Gravador Óptico em Rede
+GenericName[en]=Network Optical Disc Burner
+Comment=Queime discos, não seu computador. Grave, apague, leia e verifique CDs e DVDs pela rede local.
+Comment[en]=Burn discs, not your computer. Burn, erase, read and verify CDs and DVDs over the local network.
+Exec=/usr/bin/openburnbolt-desktop
+Icon=io.github.openburnbolt.Desktop
+Terminal=false
+Categories=Utility;AudioVideo;DiscBurning;GTK;
+Keywords=CD;DVD;ISO;gravador;disco;optico;
+StartupNotify=true
+StartupWMClass=io.github.openburnbolt.Desktop

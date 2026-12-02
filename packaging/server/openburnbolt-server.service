@@ -1,0 +1,46 @@
+[Unit]
+Description=OpenBurnBolt Server - Serviço remoto isolado para gravador óptico
+Documentation=file:///usr/share/doc/openburnbolt-server/README.md
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=openburnbolt
+Group=openburnbolt
+SupplementaryGroups=cdrom
+Environment=PYTHONPATH=/usr/lib/openburnbolt
+Environment=PYTHONUNBUFFERED=1
+ExecStart=/usr/bin/openburnbolt-server --config /etc/openburnbolt/server.toml
+Restart=on-failure
+RestartSec=5
+
+# Systemd service hardening and host isolation
+NoNewPrivileges=yes
+PrivateTmp=yes
+ProtectSystem=strict
+ProtectHome=yes
+ProtectKernelTunables=yes
+ProtectKernelModules=yes
+ProtectControlGroups=yes
+RestrictSUIDSGID=yes
+RestrictNamespaces=yes
+LockPersonality=yes
+CapabilityBoundingSet=
+ReadWritePaths=/var/lib/openburnbolt
+DevicePolicy=strict
+DeviceAllow=/dev/null rw
+DeviceAllow=/dev/zero r
+DeviceAllow=/dev/urandom r
+DeviceAllow=/dev/sr0 rw
+DeviceAllow=/dev/sg0 rw
+
+# Recursos conservadores (consumo desprezível ocioso; sem IOSchedulingClass=idle para evitar buffer underrun)
+Nice=10
+IOSchedulingClass=best-effort
+IOSchedulingPriority=6
+MemoryMax=512M
+CPUQuota=75%
+
+[Install]
+WantedBy=multi-user.target

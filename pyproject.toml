@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "openburnbolt"
+version = "0.1.1"
+description = "OpenBurnBolt: Remote Optical Disc Burning and Management for Linux — Burn discs, not your computer."
+readme = "README.md"
+license = {text = "GPL-3.0-or-later"}
+authors = [
+    {name = "Alides Baptista Chimin Junior"}
+]
+requires-python = ">=3.11"
+
+[project.urls]
+Homepage = "https://github.com/AlidesChimin/OpenBurnBolt"
+Repository = "https://github.com/AlidesChimin/OpenBurnBolt"
+Issues = "https://github.com/AlidesChimin/OpenBurnBolt/issues"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+asyncio_mode = "auto"
+testpaths = ["tests"]

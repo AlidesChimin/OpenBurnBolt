@@ -1,0 +1,80 @@
+/* SPDX-License-Identifier: GPL-3.0-or-later */
+/* OpenBurnBolt Desktop — Modern Ubuntu / GNOME Libadwaita styling */
+
+.hero-card {
+    background-color: alpha(@card_bg_color, 0.96);
+    border-radius: 16px;
+    padding: 18px 20px;
+    border: 1px solid alpha(@borders, 0.7);
+}
+
+.status-pill {
+    border-radius: 999px;
+    padding: 4px 12px;
+    font-weight: 700;
+    font-size: 0.85em;
+}
+
+.pill-ok {
+    background-color: alpha(@success_color, 0.16);
+    color: @success_color;
+}
+
+.pill-busy {
+    background-color: alpha(@accent_color, 0.18);
+    color: @accent_color;
+}
+
+.pill-warn {
+    background-color: alpha(@warning_color, 0.18);
+    color: @warning_color;
+}
+
+.pill-err {
+    background-color: alpha(@error_color, 0.16);
+    color: @error_color;
+}
+
+.drop-zone {
+    border: 2px dashed alpha(@accent_color, 0.45);
+    border-radius: 14px;
+    padding: 20px;
+    background-color: alpha(@accent_color, 0.04);
+    transition: background-color 150ms ease, border-color 150ms ease;
+}
+
+.drop-zone:drop(active) {
+    border-color: @accent_color;
+    background-color: alpha(@accent_color, 0.12);
+}
+
+.progress-card {
+    background-color: alpha(@accent_color, 0.07);
+    border: 1px solid alpha(@accent_color, 0.3);
+    border-radius: 14px;
+    padding: 14px 18px;
+}
+
+.capacity-over trough progress {
+    background-color: @error_color;
+}
+
+.capacity-warn trough progress {
+    background-color: @warning_color;
+}
+
+.capacity-ok trough progress {
+    background-color: @accent_color;
+}
+
+.monospace-pin {
+    font-family: monospace;
+    font-size: 0.9em;
+}
+
+.token-reveal-card {
+    background-color: alpha(@success_color, 0.08);
+    border: 1px solid alpha(@success_color, 0.35);
+    border-radius: 12px;
+    padding: 12px 14px;
+}
